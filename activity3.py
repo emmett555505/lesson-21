@@ -7,3 +7,4 @@ print(SPCMcountry_code.get('india', 'not found'))
 #serch dictionary for country code of japan
 print("country code for japan -")
 print(SPCMcountry_code.get('japan', 'not found'))
+#numpy    matplotlib    pandas    seaborn    streamlit
